@@ -8,8 +8,8 @@
 * file public/private
 * Search files
 * Remote upload (url upload)
-* [x] Move folder
-* [] Copy folder
+* [ ] Move folder
+* [ ] Copy folder
 
 `Download:`
 [https://github.com/loudKode/Uptobox-Client/releases](https://github.com/loudKode/Uptobox-Client/releases)<br>
