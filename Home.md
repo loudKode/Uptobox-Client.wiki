@@ -16,4 +16,4 @@
 `Help:`
 [https://github.com/loudKode/Uptobox-Client/wiki](https://github.com/loudKode/Uptobox-Client/wiki)<br>
 
-![https://i.postimg.cc/Y0sTCF4C/JR0D.png](https://i.postimg.cc/Y0sTCF4C/JR0D.png)
+![https://i.postimg.cc/GmTKyF1Z/Uptobox-Client-I5-NPhb-Zv-BN.png](https://i.postimg.cc/GmTKyF1Z/Uptobox-Client-I5-NPhb-Zv-BN.png)
