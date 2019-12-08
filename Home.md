@@ -10,7 +10,12 @@
 * [x] Remote upload (url upload)
 * [x] Move/Copy folder
 * [x] Download folder
-* [x] Shared Folder Explorer
+* [x] Shared Folder Explorer and downloader
+* [x] dealing with captcha
+* [x] portable no installation required
+* [x] shares files / folders
+
+
 
 `Download:`
 [https://github.com/loudKode/Uptobox-Client/releases](https://github.com/loudKode/Uptobox-Client/releases)<br>
